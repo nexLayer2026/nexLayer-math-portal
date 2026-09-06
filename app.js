@@ -30,120 +30,120 @@
     gallery: [
       {
         id: 'g1',
-        // titleMr: 'गोटेगाव मठ संस्थान - भव्य मुख्य परिसर',
-        // titleEn: 'Gotegaon Math Sansthan - Grand Main Campus',
-        // titleHi: 'गोटेगांव मठ संस्थान - भव्य मुख्य परिसर',
+        titleMr: 'गोटेगाव मठ संस्थान - भव्य मुख्य परिसर',
+        titleEn: 'Gotegaon Math Sansthan - Grand Main Campus',
+        titleHi: 'गोटेगांव मठ संस्थान - भव्य मुख्य परिसर',
         category: 'new_math',
         imageUrl: 'img1.jpeg',
-        // descMr: 'गोटेगाव ग्रामस्थांच्या १००% लोकवर्गणीतून उभारलेले भव्य श्री मथुरा गिरी महाराज मठ संस्थान.'
+        descMr: 'गोटेगाव ग्रामस्थांच्या १००% लोकवर्गणीतून उभारलेले भव्य श्री मथुरा गिरी महाराज मठ संस्थान.'
       },
       {
         id: 'g3',
-        // titleMr: 'श्री विठ्ठल रुक्मिणी व मथुरा गिरी महाराज समाधी स्थान',
-        // titleEn: 'Shri Vitthal Rukmini & Mathur Giri Maharaj Shrine',
-        // titleHi: 'श्री विठ्ठल रुक्मिणी एवं मथुरा गिरी महाराज समाधि स्थान',
+        titleMr: 'श्री विठ्ठल रुक्मिणी व मथुरा गिरी महाराज समाधी स्थान',
+        titleEn: 'Shri Vitthal Rukmini & Mathur Giri Maharaj Shrine',
+        titleHi: 'श्री विठ्ठल रुक्मिणी एवं मथुरा गिरी महाराज समाधि स्थान',
         category: 'maharaj',
         imageUrl: 'img3.jpeg',
-        // descMr: 'सर्व भाविकांच्या भक्ती आणि आध्यात्मिक शांतीचे पावन समाधी स्थान.'
+        descMr: 'सर्व भाविकांच्या भक्ती आणि आध्यात्मिक शांतीचे पावन समाधी स्थान.'
       },
       {
         id: 'g5',
-        // titleMr: 'मठ मंदिर शिखर व भगवा ध्वज',
-        // titleEn: 'Temple Spire & Sacred Saffron Flag',
-        // titleHi: 'मठ मंदिर शिखर एवं पवित्र भगवा ध्वज',
+        titleMr: 'मठ मंदिर शिखर व भगवा ध्वज',
+        titleEn: 'Temple Spire & Sacred Saffron Flag',
+        titleHi: 'मठ मंदिर शिखर एवं पवित्र भगवा ध्वज',
         category: 'new_math',
         imageUrl: 'img5.jpeg',
-        // descMr: 'मठाच्या भव्य शिखराची रचना व त्यावर फडकणारा गोटेगावचा पवित्र भगवा ध्वज.'
+        descMr: 'मठाच्या भव्य शिखराची रचना व त्यावर फडकणारा गोटेगावचा पवित्र भगवा ध्वज.'
       },
       {
         id: 'g6',
-        // titleMr: 'मठ निर्माण कार्य व ग्रामस्थ श्रमदान',
-        // titleEn: 'Math Construction Phase & Village Labor',
-        // titleHi: 'मठ निर्माण कार्य एवं ग्रामवासी श्रमदान',
+        titleMr: 'मठ निर्माण कार्य व ग्रामस्थ श्रमदान',
+        titleEn: 'Math Construction Phase & Village Labor',
+        titleHi: 'मठ निर्माण कार्य एवं ग्रामवासी श्रमदान',
         category: 'construction',
         imageUrl: 'img6.jpeg',
-        // descMr: 'कोणत्याही शासकीय अनुदानाशिवाय गावकऱ्यांच्या कष्टाने व श्रमाने झालेली उभारणी.'
+        descMr: 'कोणत्याही शासकीय अनुदानाशिवाय गावकऱ्यांच्या कष्टाने व श्रमाने झालेली उभारणी.'
       },
       {
         id: 'g7',
-        // titleMr: 'सभा मंडप व अंतर्गत भक्ती परिसर',
-        // titleEn: 'Sabha Mandap & Prayer Hall',
-        // titleHi: 'सभा मंडप एवं प्रार्थना हल',
+        titleMr: 'सभा मंडप व अंतर्गत भक्ती परिसर',
+        titleEn: 'Sabha Mandap & Prayer Hall',
+        titleHi: 'सभा मंडप एवं प्रार्थना हल',
         category: 'new_math',
         imageUrl: 'img7.jpeg',
-        // descMr: 'भाविकांच्या भजनासाठी आणि धार्मिक सोहळ्यांसाठी उभारलेला विशाल सभा मंडप.'
+        descMr: 'भाविकांच्या भजनासाठी आणि धार्मिक सोहळ्यांसाठी उभारलेला विशाल सभा मंडप.'
       },
       {
         id: 'g8',
-        // titleMr: 'जुन्या मठाच्या पवित्र आठवणी',
-        // titleEn: 'Heritage Old Math Memories',
-        // titleHi: 'पुराने मठ की पवित्र यादें',
+        titleMr: 'जुन्या मठाच्या पवित्र आठवणी',
+        titleEn: 'Heritage Old Math Memories',
+        titleHi: 'पुराने मठ की पवित्र यादें',
         category: 'old_math',
         imageUrl: 'img8.jpeg',
-        // descMr: 'श्री मथुरा गिरी महाराजांच्या वास्तव्याने पावन झालेल्या जुन्या ऐतिहासिक मठाच्या आठवणी.'
+        descMr: 'श्री मथुरा गिरी महाराजांच्या वास्तव्याने पावन झालेल्या जुन्या ऐतिहासिक मठाच्या आठवणी.'
       },
       {
         id: 'g9',
-        // titleMr: 'अखंड हरिनाम सप्ताह व कीर्तन सोहळा',
-        // titleEn: 'Akhand Harinam Saptah & Kirtan Event',
-        // titleHi: 'अखंड हरिनाम सप्ताह एवं कीर्तन समारोह',
+        titleMr: 'अखंड हरिनाम सप्ताह व कीर्तन सोहळा',
+        titleEn: 'Akhand Harinam Saptah & Kirtan Event',
+        titleHi: 'अखंड हरिनाम सप्ताह एवं कीर्तन समारोह',
         category: 'events',
         imageUrl: 'img9.jpeg',
-        // descMr: 'अखंड हरिनाम सप्ताह, नामांकित कीर्तनकारांचे कीर्तन आणि टाळ-मृदंगाचा गजर.'
+        descMr: 'अखंड हरिनाम सप्ताह, नामांकित कीर्तनकारांचे कीर्तन आणि टाळ-मृदंगाचा गजर.'
       },
       {
         id: 'g10',
-        // titleMr: 'मंदिर कळस व स्थापत्य सौंदर्य',
-        // titleEn: 'Temple Dome & Traditional Architecture',
-        // titleHi: 'मंदिर कलश एवं पारंपरिक वास्तुकला',
+        titleMr: 'मंदिर कळस व स्थापत्य सौंदर्य',
+        titleEn: 'Temple Dome & Traditional Architecture',
+        titleHi: 'मंदिर कलश एवं पारंपरिक वास्तुकला',
         category: 'new_math',
         imageUrl: 'img10.jpeg',
-        // descMr: 'मठाच्या भव्य कळसाचे व पारंपरिक दगडी वास्तुकलेचे नयनरम्य दृश्य.'
+        descMr: 'मठाच्या भव्य कळसाचे व पारंपरिक दगडी वास्तुकलेचे नयनरम्य दृश्य.'
       },
       {
         id: 'g11',
-        // titleMr: 'महाप्रसाद सोहळा व भाविक सेवा',
-        // titleEn: 'Mahaprasad Bhandara & Devotee Gathering',
-        // titleHi: 'महाप्रसाद समारोह एवं श्रद्धालु सेवा',
+        titleMr: 'महाप्रसाद सोहळा व भाविक सेवा',
+        titleEn: 'Mahaprasad Bhandara & Devotee Gathering',
+        titleHi: 'महाप्रसाद समारोह एवं श्रद्धालु सेवा',
         category: 'events',
         imageUrl: 'img11.jpeg',
-        // descMr: 'वार्षिक उत्सवाप्रसंगी आयोजित भव्य महाप्रसाद सोहळा व अन्नदान सेवा.'
+        descMr: 'वार्षिक उत्सवाप्रसंगी आयोजित भव्य महाप्रसाद सोहळा व अन्नदान सेवा.'
       },
       {
         id: 'g12',
-        // titleMr: 'मंदिर प्रांगण व मुख्य परिसर',
-        // titleEn: 'Temple Courtyard & Campus',
-        // titleHi: 'मंदिर प्रांगण एवं मुख्य परिसर',
+        titleMr: 'मंदिर प्रांगण व मुख्य परिसर',
+        titleEn: 'Temple Courtyard & Campus',
+        titleHi: 'मंदिर प्रांगण एवं मुख्य परिसर',
         category: 'new_math',
         imageUrl: 'img12.jpeg',
-        // descMr: 'सायंकाळच्या वेळी उजळून निघणारा मठाचा मंगलमय व शांत परिसर.'
+        descMr: 'सायंकाळच्या वेळी उजळून निघणारा मठाचा मंगलमय व शांत परिसर.'
       },
       {
         id: 'g13',
-        // titleMr: 'महाराज समाधी मंदिर प्रवेश व पायरी',
-        // titleEn: 'Maharaj Samadhi Shrine Steps & Entrance',
-        // titleHi: 'महाराज समाधि मंदिर प्रवेश एवं सीढ़ियाँ',
+        titleMr: 'महाराज समाधी मंदिर प्रवेश व पायरी',
+        titleEn: 'Maharaj Samadhi Shrine Steps & Entrance',
+        titleHi: 'महाराज समाधि मंदिर प्रवेश एवं सीढ़ियाँ',
         category: 'maharaj',
         imageUrl: 'img13.jpeg',
-        // descMr: 'भाविकांचे श्रद्धास्थान असलेली महाराजांची समाधी व पायरी दर्शन.'
+        descMr: 'भाविकांचे श्रद्धास्थान असलेली महाराजांची समाधी व पायरी दर्शन.'
       },
       {
         id: 'g14',
-        // titleMr: 'मंदिर पायाभरणी व बांधकाम सुदृढीकरण',
-        // titleEn: 'Temple Reinforcement & Foundation Phase',
-        // titleHi: 'मंदिर नींव एवं सुदृढ़ीकरण चरण',
+        titleMr: 'मंदिर पायाभरणी व बांधकाम सुदृढीकरण',
+        titleEn: 'Temple Reinforcement & Foundation Phase',
+        titleHi: 'मंदिर नींव एवं सुदृढ़ीकरण चरण',
         category: 'construction',
         imageUrl: 'img14.jpeg',
-        // descMr: 'मठ उभारणीदरम्यान गावकऱ्यांच्या देखरेखीखाली झालेले भक्कम काम.'
+        descMr: 'मठ उभारणीदरम्यान गावकऱ्यांच्या देखरेखीखाली झालेले भक्कम काम.'
       },
       {
         id: 'g15',
-        // titleMr: 'सायंकाळची भव्य मंदिर रोषणाई',
-        // titleEn: 'Evening Illuminations & Grand View',
-        // titleHi: 'संध्याकालीन मंदिर प्रकाश सज्जा',
+        titleMr: 'सायंकाळची भव्य मंदिर रोषणाई',
+        titleEn: 'Evening Illuminations & Grand View',
+        titleHi: 'संध्याकालीन मंदिर प्रकाश सज्जा',
         category: 'new_math',
         imageUrl: 'img15.jpeg',
-        // descMr: 'रोषणाईने नटलेला गोटेगावचा भव्य श्री मथुरा गिरी महाराज मठ.'
+        descMr: 'रोषणाईने नटलेला गोटेगावचा भव्य श्री मथुरा गिरी महाराज मठ.'
       }
     ],
 
@@ -278,8 +278,8 @@
       }
     }
 
-    openLightbox(imageUrl, title, desc) {
-      this.lightboxImage = { imageUrl, title, desc };
+    openLightbox(imageUrl) {
+      this.lightboxImage = imageUrl;
       renderApp();
     }
 
@@ -711,30 +711,14 @@
 
         <!-- Gallery Grid -->
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          ${items.map(item => {
-            const title = store.lang === 'en' ? item.titleEn : (store.lang === 'hi' ? item.titleHi : item.titleMr);
-            const desc = item.descMr;
-            const safeTitle = title.replace(/'/g, "\\'");
-            const safeDesc = desc.replace(/'/g, "\\'");
-            return `
-            <div onclick="window.openLightbox('${item.imageUrl}', '${safeTitle}', '${safeDesc}')" class="group bg-white dark:bg-stone-800 rounded-2xl overflow-hidden border border-amber-200 dark:border-stone-700 shadow-md hover:shadow-xl transition transform hover:-translate-y-1 cursor-pointer">
-              <div class="relative h-56 overflow-hidden bg-stone-200 dark:bg-stone-900">
-                <img src="${item.imageUrl}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" />
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4">
-                  <span class="text-white text-xs font-bold bg-orange-600/90 px-3 py-1 rounded-full flex items-center gap-1.5"><i class="fa-solid fa-magnifying-glass-plus"></i> Zoom</span>
-                </div>
-              </div>
-              <div class="p-4 space-y-1">
-                <h4 class="font-bold text-amber-950 dark:text-amber-200 text-base">
-                  ${title}
-                </h4>
-                <p class="text-xs text-stone-600 dark:text-stone-400">
-                  ${desc}
-                </p>
+          ${items.map(item => `
+            <div onclick="window.openLightbox('${item.imageUrl}')" class="group relative h-64 sm:h-72 lg:h-80 rounded-2xl overflow-hidden border border-amber-200/80 dark:border-stone-700/80 shadow-md hover:shadow-2xl transition duration-300 transform hover:-translate-y-1.5 cursor-pointer bg-stone-200 dark:bg-stone-900">
+              <img src="${item.imageUrl}" alt="श्री मथुरा गिरी महाराज मठ संस्थान गोटेगाव" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" onerror="this.onerror=null; this.src.includes('public/images/') ? this.src=this.src.split('/').pop() : this.src='public/images/'+this.src.split('/').pop();" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-4">
+                <span class="text-white text-xs font-bold bg-orange-600/95 backdrop-blur-sm px-4 py-2 rounded-full flex items-center gap-2 shadow-lg tracking-wide"><i class="fa-solid fa-magnifying-glass-plus"></i> ${store.lang === 'en' ? 'Zoom Photo' : (store.lang === 'hi' ? 'फोटो बड़ा देखें' : 'फोटो झूम करा')}</span>
               </div>
             </div>
-            `;
-          }).join('')}
+          `).join('')}
         </div>
       </section>
     `;
@@ -1068,23 +1052,15 @@
 
   function renderLightboxModal() {
     if (!store.lightboxImage) return '';
-    const { imageUrl, title, desc } = store.lightboxImage;
+    const imageUrl = typeof store.lightboxImage === 'string' ? store.lightboxImage : (store.lightboxImage.imageUrl || '');
     return `
-      <div class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/90 backdrop-blur-md transition-opacity duration-300" onclick="window.closeLightbox()">
-        <div class="relative max-w-4xl w-full bg-stone-900 rounded-3xl overflow-hidden shadow-2xl border border-amber-500/30 text-white" onclick="event.stopPropagation()">
-          <button onclick="window.closeLightbox()" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/60 hover:bg-orange-600 text-white font-bold flex items-center justify-center transition shadow-lg border border-stone-700" title="Close">
-            <i class="fa-solid fa-xmark text-lg"></i>
+      <div class="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 bg-black/90 backdrop-blur-md transition-opacity duration-300 cursor-zoom-out" onclick="window.closeLightbox()">
+        <div class="relative max-w-5xl max-h-[92vh] w-auto bg-transparent rounded-3xl overflow-hidden shadow-2xl cursor-default" onclick="event.stopPropagation()">
+          <button onclick="window.closeLightbox()" class="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-black/70 hover:bg-orange-600 text-white font-bold flex items-center justify-center transition shadow-xl border border-white/20 hover:scale-110" title="Close">
+            <i class="fa-solid fa-xmark text-lg sm:text-xl"></i>
           </button>
-          <div class="max-h-[75vh] bg-black flex items-center justify-center overflow-hidden">
-            <img src="${imageUrl}" alt="${title}" class="max-h-[75vh] w-auto object-contain mx-auto" />
-          </div>
-          <div class="p-6 bg-gradient-to-t from-stone-950 via-stone-900 to-stone-900 space-y-2 border-t border-stone-800">
-            <h3 class="text-xl sm:text-2xl font-bold font-cinzel text-amber-300">
-              ${title}
-            </h3>
-            <p class="text-sm text-stone-300 leading-relaxed">
-              ${desc}
-            </p>
+          <div class="flex items-center justify-center overflow-hidden rounded-3xl">
+            <img src="${imageUrl}" alt="श्री मथुरा गिरी महाराज मठ संस्थान गोटेगाव" class="max-h-[88vh] max-w-full w-auto object-contain rounded-2xl shadow-2xl mx-auto" onerror="this.onerror=null; this.src.includes('public/images/') ? this.src=this.src.split('/').pop() : this.src='public/images/'+this.src.split('/').pop();" />
           </div>
         </div>
       </div>
@@ -1140,8 +1116,8 @@
     renderApp();
   };
 
-  window.openLightbox = function (imageUrl, title, desc) {
-    store.openLightbox(imageUrl, title, desc);
+  window.openLightbox = function (imageUrl) {
+    store.openLightbox(imageUrl);
   };
 
   window.closeLightbox = function () {
