@@ -34,7 +34,7 @@
         titleEn: 'Gotegaon Math Sansthan - Grand Main Campus',
         titleHi: 'गोटेगांव मठ संस्थान - भव्य मुख्य परिसर',
         category: 'new_math',
-        imageUrl: 'public/images/img1.jpeg',
+        imageUrl: 'img1.jpeg',
         descMr: 'गोटेगाव ग्रामस्थांच्या १००% लोकवर्गणीतून उभारलेले भव्य श्री मथुरा गिरी महाराज मठ संस्थान.'
       },
       {
@@ -43,7 +43,7 @@
         titleEn: 'Shri Vitthal Rukmini & Mathur Giri Maharaj Shrine',
         titleHi: 'श्री विठ्ठल रुक्मिणी एवं मथुरा गिरी महाराज समाधि स्थान',
         category: 'maharaj',
-        imageUrl: 'public/images/img3.jpeg',
+        imageUrl: 'img3.jpeg',
         descMr: 'सर्व भाविकांच्या भक्ती आणि आध्यात्मिक शांतीचे पावन समाधी स्थान.'
       },
       {
@@ -52,7 +52,7 @@
         titleEn: 'Temple Spire & Sacred Saffron Flag',
         titleHi: 'मठ मंदिर शिखर एवं पवित्र भगवा ध्वज',
         category: 'new_math',
-        imageUrl: 'public/images/img5.jpeg',
+        imageUrl: 'img5.jpeg',
         descMr: 'मठाच्या भव्य शिखराची रचना व त्यावर फडकणारा गोटेगावचा पवित्र भगवा ध्वज.'
       },
       {
@@ -61,7 +61,7 @@
         titleEn: 'Math Construction Phase & Village Labor',
         titleHi: 'मठ निर्माण कार्य एवं ग्रामवासी श्रमदान',
         category: 'construction',
-        imageUrl: 'public/images/img6.jpeg',
+        imageUrl: 'img6.jpeg',
         descMr: 'कोणत्याही शासकीय अनुदानाशिवाय गावकऱ्यांच्या कष्टाने व श्रमाने झालेली उभारणी.'
       },
       {
@@ -70,7 +70,7 @@
         titleEn: 'Sabha Mandap & Prayer Hall',
         titleHi: 'सभा मंडप एवं प्रार्थना हल',
         category: 'new_math',
-        imageUrl: 'public/images/img7.jpeg',
+        imageUrl: 'img7.jpeg',
         descMr: 'भाविकांच्या भजनासाठी आणि धार्मिक सोहळ्यांसाठी उभारलेला विशाल सभा मंडप.'
       },
       {
@@ -79,7 +79,7 @@
         titleEn: 'Heritage Old Math Memories',
         titleHi: 'पुराने मठ की पवित्र यादें',
         category: 'old_math',
-        imageUrl: 'public/images/img8.jpeg',
+        imageUrl: 'img8.jpeg',
         descMr: 'श्री मथुरा गिरी महाराजांच्या वास्तव्याने पावन झालेल्या जुन्या ऐतिहासिक मठाच्या आठवणी.'
       },
       {
@@ -88,7 +88,7 @@
         titleEn: 'Akhand Harinam Saptah & Kirtan Event',
         titleHi: 'अखंड हरिनाम सप्ताह एवं कीर्तन समारोह',
         category: 'events',
-        imageUrl: 'public/images/img9.jpeg',
+        imageUrl: 'img9.jpeg',
         descMr: 'अखंड हरिनाम सप्ताह, नामांकित कीर्तनकारांचे कीर्तन आणि टाळ-मृदंगाचा गजर.'
       },
       {
@@ -97,7 +97,7 @@
         titleEn: 'Temple Dome & Traditional Architecture',
         titleHi: 'मंदिर कलश एवं पारंपरिक वास्तुकला',
         category: 'new_math',
-        imageUrl: 'public/images/img10.jpeg',
+        imageUrl: 'img10.jpeg',
         descMr: 'मठाच्या भव्य कळसाचे व पारंपरिक दगडी वास्तुकलेचे नयनरम्य दृश्य.'
       },
       {
@@ -106,7 +106,7 @@
         titleEn: 'Mahaprasad Bhandara & Devotee Gathering',
         titleHi: 'महाप्रसाद समारोह एवं श्रद्धालु सेवा',
         category: 'events',
-        imageUrl: 'public/images/img11.jpeg',
+        imageUrl: 'img11.jpeg',
         descMr: 'वार्षिक उत्सवाप्रसंगी आयोजित भव्य महाप्रसाद सोहळा व अन्नदान सेवा.'
       },
       {
@@ -115,7 +115,7 @@
         titleEn: 'Temple Courtyard & Campus',
         titleHi: 'मंदिर प्रांगण एवं मुख्य परिसर',
         category: 'new_math',
-        imageUrl: 'public/images/img12.jpeg',
+        imageUrl: 'img12.jpeg',
         descMr: 'सायंकाळच्या वेळी उजळून निघणारा मठाचा मंगलमय व शांत परिसर.'
       },
       {
@@ -124,7 +124,7 @@
         titleEn: 'Maharaj Samadhi Shrine Steps & Entrance',
         titleHi: 'महाराज समाधि मंदिर प्रवेश एवं सीढ़ियाँ',
         category: 'maharaj',
-        imageUrl: 'public/images/img13.jpeg',
+        imageUrl: 'img13.jpeg',
         descMr: 'भाविकांचे श्रद्धास्थान असलेली महाराजांची समाधी व पायरी दर्शन.'
       },
       {
@@ -133,7 +133,7 @@
         titleEn: 'Temple Reinforcement & Foundation Phase',
         titleHi: 'मंदिर नींव एवं सुदृढ़ीकरण चरण',
         category: 'construction',
-        imageUrl: 'public/images/img14.jpeg',
+        imageUrl: 'img14.jpeg',
         descMr: 'मठ उभारणीदरम्यान गावकऱ्यांच्या देखरेखीखाली झालेले भक्कम काम.'
       },
       {
@@ -142,7 +142,7 @@
         titleEn: 'Evening Illuminations & Grand View',
         titleHi: 'संध्याकालीन मंदिर प्रकाश सज्जा',
         category: 'new_math',
-        imageUrl: 'public/images/img15.jpeg',
+        imageUrl: 'img15.jpeg',
         descMr: 'रोषणाईने नटलेला गोटेगावचा भव्य श्री मथुरा गिरी महाराज मठ.'
       }
     ],
