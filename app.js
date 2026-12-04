@@ -292,7 +292,7 @@
   const store = new MathAppStore();
 
   // Links & Constants
-  const GOOGLE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSdLPQDmZlunvG1TAb8fPePKSg65SxLzghKN0UjwSsjSKRHgiA/viewform?usp=header';
+  const GOOGLE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLScy9WrQOIDB1Jz9xfOs6O3AWDUIzog3WxTQtm8tGoMlwyvrZw/viewform?usp=header';
   const GOOGLE_MAPS_URL = 'https://www.google.com/maps/place/Shri+Mthur+Giri+Maharaj+Sansthan+Gotegaon/@18.6325101,76.0856975,196m/data=!3m1!1e3!4m6!3m5!1s0x3bc56bb44c57f33b:0x7826f6f2dccf346a!8m2!3d18.6325012!4d76.0863546!16s%2Fg%2F11sw13f96x?entry=ttu&g_ep=EgoyMDI2MDgxNy4wIKXMDSoASAFQAw%3D%3D';
   const OFFICIAL_EMAIL = 'nexlayar2026@gmail.com';
 
